@@ -68,7 +68,7 @@ header a {
   color: var(--ink);
 }
 
-header a:hover, a:is(:hover, :focus-visible) .domain {
+header a:hover, a.domain:hover, a:is(:hover, :focus-visible) .domain {
   color: var(--ink);
   text-decoration-color: currentColor;
 }
